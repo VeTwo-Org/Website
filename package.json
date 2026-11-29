@@ -62,7 +62,7 @@
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "eslint": "catalog:",
-    "eslint-config-next": "16.4.0",
+    "eslint-config-next": "16.4.6",
     "postcss": "catalog:",
     "puppeteer": "^25.16.0",
     "tailwindcss": "catalog:",
