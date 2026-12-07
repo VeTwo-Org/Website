@@ -64,7 +64,7 @@
     "eslint": "catalog:",
     "eslint-config-next": "16.4.0",
     "postcss": "catalog:",
-    "puppeteer": "^25.16.0",
+    "puppeteer": "^26.0.0",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:"
